@@ -1,0 +1,6 @@
+
+ hadoop jar /home/maria_dev/MapReduceDemo.jar file.txt  output
+
+ output folder created on local
+ file.txt must be present on hdfs
+ jar file mut be present on local
